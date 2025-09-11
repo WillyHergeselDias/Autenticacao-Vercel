@@ -24,6 +24,26 @@
             <input type="password" id="regPass" placeholder="Nova Senha" required>
             <button type="submit">Registrar</button>
         </form>
+        <form id="changePasswordForm">
+            <h2>Alterar Senha</h2>
+            <input type="text" id="changeUsername" placeholder="Usuário" required>
+            <input type="password" id="currentPassword" placeholder="Senha Atual" required>
+            <input type="password" id="newPassword" placeholder="Nova Senha" required>
+            <button type="submit">Alterar Senha</button>
+        </form>
+    <button id="deleteAccountBtn">Deletar Conta</button>
+    <!-- Modal de Confirmação -->
+<div id="deleteAccountModal" class="modal">
+    <div class="modal-content">
+        <h2>Tem certeza que deseja deletar sua conta?</h2>
+        <p>Esta ação é irreversível.</p>
+        <input type="text" id="deleteUser" placeholder = "Digite seu usuário" required>
+        <input type="password" id="deletePassword" placeholder="Digite sua senha" required>
+        <button id="confirmDeleteBtn">Confirmar</button>
+        <button id="cancelDeleteBtn">Cancelar</button>
+    </div>
+</div>
+
     </div>
     <script src="script.js"></script>
 </body>
